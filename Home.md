@@ -1,15 +1,20 @@
 # Índice
 
-1. [Rendimiento](#rendimiento)
-2. [Mobs en general](#mobs)
-3. [Interfaz de usuario](#hud)
-4. [Movimiento del jugador](#movimiento)
-5. [Experiencia de juego](#experiencia)
-6. [Físicas del juego](#fisicas)
-7. [Audio del juego](#audio)
-8. [Ajustes del juego](#ajustes)
-9. [Items](#items)
+- [Índice](#índice)
+  - [Lista de Mods para Minecraft 1.18.2](#lista-de-mods-para-minecraft-1182)
+    - [Experiencia básica](#experiencia-básica)
+    - [Rendimiento](#rendimiento)
+    - [Mobs](#mobs)
+    - [Interfaz de usuario](#interfaz-de-usuario)
+    - [Movimiento del jugador](#movimiento-del-jugador)
+    - [Experiencia de juego](#experiencia-de-juego)
+    - [Físicas del juego](#físicas-del-juego)
+    - [Audio del juego](#audio-del-juego)
+    - [Ajustes durante el juego](#ajustes-durante-el-juego)
+    - [Items](#items)
+    - [Librerías](#librerías)
 
+---
 
 ## Lista de Mods para Minecraft 1.18.2
 
@@ -17,7 +22,13 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-## Rendimiento<a name="rendimiento"></a>
+### Experiencia básica
+
+Para comenzar pensé en mencionar los mods que afectan cosas como el sonido o cosas visuales como el hud, shaders y resources packs.
+
+- [Complementary shaders](https://www.complementary.dev/shaders/)
+
+### Rendimiento
 
 - **sodium-fabric-mc1.19.2-0.4.4+build.18**: Sodium is a free and open-source rendering engine replacement for the Minecraft client which greatly improves frame rates and stuttering while fixing many graphical issues.
 - **lithium-fabric-mc1.19.2-0.10.2**: Lithium is a general-purpose optimization mod for Minecraft which works to improve a number of systems (game physics, mob AI, block ticking, etc) without changing any behavior.
@@ -32,7 +43,7 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Mobs<a name="mobs"></a>
+### Mobs
 
 - **BetterAnimationsCollection-v4.0.4-1.19.2-Fabric**: aims to improve the atmosphere of Minecraft by changing the in-game models to allow for better animations and subtle effects.  
 `requiere fabric-api, PuzzlesLib, ForgeConfigAPIPort`
@@ -43,7 +54,7 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Interfaz de usuario<a name="hud"></a>
+### Interfaz de usuario
 
 - **dynamiccrosshair-3.11+1.19.2**: Dynamic Crosshair is a Minecraft mod for the Fabric launcher. It hides or changes the crosshair dependent on context.  
 `requiere fabric-api, cloth-config`
@@ -65,7 +76,7 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Movimiento del jugador<a name="movimiento"></a>
+### Movimiento del jugador
 
 - **BetterThirdPerson-Fabric-1.19-1.8.1**: Mod adds independent rotation of the camera in a third person view.
 - **camerautils-1.19.2-1.0.2**: Camera Utils is a client side Fabric mod that adds convenient features related to the players camera.
@@ -84,7 +95,7 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Experiencia de juego<a name="experiencia"></a>
+### Experiencia de juego
 
 - **Jade-1.19.1-fabric-8.6.0**: It provides a small unobtrusive tooltip on top of the screen with information about the block the player is looking at
 - **JadeAddons-1.19.2-fabric-3.0.0**: This mod adds more mod supports for Jade  
@@ -104,7 +115,7 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Físicas del juego<a name="fisicas"></a>
+### Físicas del juego
 
 - **SnowRealMagic-1.19.2-fabric-5.0.4**: This simple tweak mod can enrich the vanilla snow layer's behavior.  
 `requiere Kiwi, cloth-config`
@@ -113,7 +124,7 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Audio del juego<a name="audio"></a>
+### Audio del juego
 
 - **DynamicSurroundings-RemasteredFabric-1.19-0.1.1**: This mod is a spiritual successor to the Forge based Dynamic Surroundings series.
 - **PresenceFootsteps-1.6.3**This is the continuation of Huricaaan (Ha3)'s original mod, maintained and updated to the latest version of Minecraft.
@@ -131,13 +142,13 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 
 ---
 
-### Ajustes durante el juego<a name="ajustes"></a>
+### Ajustes durante el juego
 
 - **modmenu-4.1.1**: Adds a screen for viewing a list of installed mods.
 
 ---
 
-### Items<a name="items"></a>
+### Items
 
 - **craftable_enchanted_golden_apple-1.0.3**: Adds the 1.8 crafting recipe for the Enchanted Golden Apple back into the game!
 
@@ -161,5 +172,3 @@ Hola a todos, llevo un tiempo pensando hacer este repositorio con la intención 
 - **projectiledamage-fabric-2.2.0+1.19**: Adds new EntityAttribute to the game. This allows customization of damage done by individual Bow and Crossbow items in the game.
 - **geckolib-fabric-1.19-3.1.37**: Is an animation engine for Minecraft Mods
 - **CreativeCore_FABRIC_v2.9.1_mc1.19.2**: A simple core mod required by most of my mods, containing useful features like a gui-api, packet system, dynamic rendering system, easy asm transformation name manager and other useful stuff.
-
----
