@@ -38,3 +38,7 @@
 - [Cave Dust](https://www.curseforge.com/minecraft/mc-mods/cave-dust)
 - [Visuality: Reforged](https://www.curseforge.com/minecraft/mc-mods/visuality-reforged)
 - [Clear Despawn](https://www.curseforge.com/minecraft/mc-mods/clear-despawn)
+
+## Opciones alternativas de mods
+
+- [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) puede usarse en lugar de `Forge Config Screens`

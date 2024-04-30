@@ -132,7 +132,6 @@
 - [Towers of the Wild: Reloaded](https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-reloaded)
 - [Towers of the Wild: Additions](https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-additions)
 - [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
-- [Subterranean Wilderness](https://www.curseforge.com/minecraft/mc-mods/subterranean-wilderness)
 
 ## Nuevas mecánicas en el juego
 
@@ -164,6 +163,7 @@
 - [Two Players One Horse](https://www.curseforge.com/minecraft/mc-mods/two-players-one-horse)
 - [Horse Combat Controls](https://www.curseforge.com/minecraft/mc-mods/horse-combat-controls)
 - [Callable Horses](https://www.curseforge.com/minecraft/mc-mods/callable-horses)
+- [Just Another Rotten Flesh to Leather Mod](https://www.curseforge.com/minecraft/mc-mods/just-another-rotten-flesh-to-leather-mod)
 
 ## Combate
 
